@@ -1,0 +1,23 @@
+app/models.py
+  6513f68d7d022b06 83-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "a40fb39aeaf12132604dab974eb39e596db86d1c",
+  "prompts": {
+    "6513f68d7d022b06": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "87eac754-d125-4a90-b417-65cdb3e0ccfc",
+        "model": "copilot/claude-opus-4.6"
+      },
+      "human_author": "Precious Okolaa",
+      "messages": [],
+      "total_additions": 12,
+      "total_deletions": 0,
+      "accepted_lines": 12,
+      "overriden_lines": 0
+    }
+  }
+}
